@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشيخ إدوم أحمد جد | أثرٌ يبقى</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <style>
+        body { 
+            font-family: 'Tajawal', sans-serif; 
+            background-color: #f4f7f6; 
+            color: #333; 
+        }
+        h1, h2, h3 { 
+            font-family: 'Amiri', serif; 
+        }
+        .hero-section { 
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white; 
+            padding: 120px 0; 
+            text-align: center; 
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,%3Csvg width="100" height="100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M0 0h100v100H0z" fill="none"/%3E%3Cpath d="M50 10L60 40L90 40L65 60L75 90L50 70L25 90L35 60L10 40L40 40z" fill="rgba(255,255,255,0.03)"/%3E%3C/svg%3E');
+            opacity: 0.1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .divider { 
+            width: 100px; 
+            height: 3px; 
+            background: #e67e22; 
+            margin: 20px auto; 
+        }
+        .card { 
+            border: none; 
+            border-radius: 15px; 
+            overflow: hidden; 
+            transition: 0.3s; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+            height: 100%;
+        }
+        .card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+        }
+        .footer { 
+            background: #2c3e50; 
+            color: white; 
+            padding: 40px 0; 
+            text-align: center; 
+        }
+        .quote-box { 
+            background: white; 
+            border-right: 5px solid #e67e22; 
+            padding: 25px; 
+            border-radius: 10px; 
+            margin-bottom: 40px; 
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        .article-section {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            line-height: 2;
+        }
+        .article-section h3 {
+            color: #2c3e50;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            position: relative;
+            padding-right: 20px;
+        }
+        .article-section h3::before {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 5px;
+            height: 25px;
+            background: #e67e22;
+            border-radius: 3px;
+        }
+        .article-section p {
+            text-align: justify;
+            font-size: 1.1rem;
+        }
+        .section-title {
+            color: #2c3e50;
+            font-size: 2rem;
+            margin: 40px 0 20px 0;
+            font-weight: bold;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #e67e22;
+        }
+        .activities-section {
+            background: white;
+            padding: 50px 0;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        .activity-item {
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(230, 126, 34, 0.05) 0%, rgba(230, 126, 34, 0.02) 100%);
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-right: 4px solid #e67e22;
+            transition: all 0.3s ease;
+        }
+        .activity-item:hover {
+            transform: translateX(-10px);
+            box-shadow: 0 5px 15px rgba(230, 126, 34, 0.2);
+        }
+        .activity-item h4 {
+            color: #2c3e50;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .intro-text {
+            font-size: 1.2rem;
+            line-height: 2.2;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">الشيخ إدوم أحمد جد</a>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container hero-content">
+            <h1 class="display-3 mb-3">أثرٌ يبقى بعد الرحيل</h1>
+            <p class="lead fs-3">«خيرُ الناس أنفعهم للناس»</p>
+            <div class="divider"></div>
+            <p class="fs-5">توثيق لمسيرة الشيخ العطرة في العلم والعمل الإنساني</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="quote-box">
+                        <p class="fs-5 fst-italic mb-0">"الشيخ إدوم أحمد جد، رحمه الله رحمة واسعة، واحد من أولئك الرجال الذين لا تُقاس أعمارهم بعدد السنين، وإنما تُقاس بما خلّفوه من آثار."</p>
+                    </div>
+                    <p class="intro-text">عرفه الناس كافلًا لليتيم، وحاضنًا للضعيف، وملجأً لكل محتاج. أسّس رحمه الله <strong>جمعية نافع</strong> في مدينة لعيون، فجعلها منارةً للخير، ووعاءً جامعًا لأعمال البر والإحسان من بناء مساجد وحفر آبار وإعانة الضعفاء.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">سجل العطاء</h2>
+
+            <div class="activities-section">
+                <div class="activity-item">
+                    <h4>🕌 مركز فطيم بنت سيف لتحفيظ القرآن الكريم</h4>
+                    <p class="mb-0">حفل تخرج الدفعة الأولى من حفظة كتاب الله العزيز في قرية الصفا، حيث تخرج عشرات الطلاب المجيدين لتلاوة القرآن الكريم.</p>
+                </div>
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.07 AM.jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.06 AM (1).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.06 AM.jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 6.25.37 PM.jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.07 AM.jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 9.14.44 PM (2).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 9.14.45 PM.jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 9.14.45 PM (1).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 9.14.44 PM (1).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 6.25.36 PM.jpeg">
+                <div class="activity-item">
+                    <h4>🤝 جمعية نافع للأعمال الخيرية</h4>
+                    <p class="mb-0">مؤسسة خيرية شاملة تعنى بكفالة الأيتام، وإعانة الأرامل، ومساعدة المحتاجين في مدينة لعيون والمناطق المحيطة.</p>
+                </div>
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 10.13.56 PM.jpeg">
+<img src="c:\Users\HP\Downloads\hhh.jpeg">
+                <div class="activity-item">
+                    <h4>🍽️ إفطار الصائم</h4>
+                    <p class="mb-0">مشروع موسمي خيري لتقديم وجبات الإفطار للصائمين في شهر رمضان المبارك، يشمل المئات من الأسر المحتاجة.</p>
+                </div>
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 6.25.36 PM (1).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 6.25.36 PM (2).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 10.13.56 PM (1).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 10.23.26 PM (1).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 10.23.26 PM.jpeg">
+                <div class="activity-item">
+                    <h4>🏗️ بناء المساجد</h4>
+                    <p class="mb-0">مساهمات فعالة في بناء وترميم المساجد ومراكز تحفيظ القرآن الكريم في مختلف القرى والمناطق.</p>
+                </div>
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.04 AM (2).jpeg">
+<img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.04 AM (3).jpeg">
+                <div class="activity-item">
+                    <h4>💧 حفر الآبار</h4>
+                    <p class="mb-0">مشاريع حيوية لحفر الآبار وتوفير المياه النظيفة للمناطق التي تعاني من شح المياه.</p>
+                </div>
+                <img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.05 AM (2).jpeg">
+
+                <div class="activity-item">
+                    <h4>📚 محظرة الإمام نافع</h4>
+                    <p class="mb-0">محظرة قرآنية أُنشئت في أوائل الثمانينيات، خرّجت عشرات الحفظة المتقنين لكتاب الله تعالى.</p>
+                </div>
+                <img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.05 AM (3).jpeg">
+                <img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.05 AM.jpeg">
+                <img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-15 at 1.43.04 AM.jpeg">
+                <img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 6.25.35 PM (4).jpeg">
+                <img src="c:\Users\HP\Downloads\WhatsApp Image 2026-01-14 at 6.25.35 PM (3).jpeg">
+            </div>
+
+            <div class="row g-4 mt-5">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">مركز فطيم بنت سيف</h5>
+                            <p class="card-text text-muted">مركز متخصص في تحفيظ القرآن الكريم، يقدم تعليماً مجانياً للطلاب والطالبات.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">جمعية نافع</h5>
+                            <p class="card-text text-muted">جمعية خيرية شاملة تعمل في مجالات الكفالة والإغاثة والمشاريع التنموية.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">محظرة الإمام نافع</h5>
+                            <p class="card-text text-muted">محظرة قرآنية عريقة تخرج منها المئات من حفظة كتاب الله العزيز.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="article-section">
+                <h2 class="text-center mb-5" style="color: #e67e22;">من كتابات الدكتور عبدالله عبداللطيف</h2>
+                <h3>شيخي الأستاذ إدوم بن فضيلي كما عرفته</h3>
+                
+                <p>أعتذر للأعلام والأدباء في هذا المجلس المبارك فلقد حرصت خلال الفترة الماضية على التزام دوري الطبيعي في تحري الاستفادة دون تعليق والإحجام عن المشاركة دون تحقيق؛ أما وقد ذكر الليلة "الأستاذ إدوم بن فضيلي بن أحمد جد" وأثيرت سيرته العطرة -وهو من كان يقوّم خطواتي الأولى في التعلم والوعي- فلا بد من مشاركتكم بعض ما عرفت في هذا الرجل النبيل والأستاذ الجليل الذي وافته المنية رحمه الله في الرابع مارس 2020م.</p>
+
+                <h3>الأستاذ إدوم مفتاح للخير</h3>
+                <p>لقد كان الأستاذ إدوم – رحمه الله – مفتاحا للخير؛ يطرق له أكثر من باب، ويضرب له في كل غنيمة بسهم، ويحتال له ما وسعته الحيلة. فهو في المحظرة أستاذ، وفي المسجد إمام، وفي المجتمع فاعل خَيْرِيٌّ، ووجيه اجتماعي، ومؤطر مدني؛ يُعلّم الجاهل، ويكفل اليتيم، ويعيل الأرملة، ويكسب المعدوم، يمشي في الحاجة، ويسدي النصيحة، ويبذل المشورة.</p>
+
+                <h3>إدوم أستاذ الإيجابية وبعد النظر</h3>
+                <p>تنحلّ الدلالة الفلسفية للإيجابية عن معاني التفاعل والتعاون والمبادرة للخيار الأفضل في الظرف الأسوء، وتفرّس الجوانب المفيدة في الخيارات المعروضة، وقد حظي أستاذنا إدوم بن فضيلي من ذلك بكثير مع أناة لا تخفى، وبعد نظر لا تخطئه العين.</p>
+
+                <h3>إدوم شجرة الأخلاق المثمرة</h3>
+                <p>حباه الله بأخلاق نادرة تدلّ على معدنه النفيس؛ فهو في أخلاقه صبورٌ لمن آذاه، عفوٌّ عمن جفاه، وَدُودٌ لمن قلاه، بل يبادل ذلك كله بالمعروف والإحسان.</p>
+
+                <h3>الأستاذ إدوم روح شبابية وتفهم للاختلاف</h3>
+                <p>لم تمنعه مكانة المشيخة ولا سنّ الشيخوخة من روحه الشبابية التي ظل يتمتع بها حتى وفاته، كما لم تحمله أُستاذيتُه للجميع وأفضاله عليهم على مصادرة آرائهم، واحتكار الحقيقة دونهم؛ فهو يستمع لرأي ابنه، ويستفيد من فهم تلميذه، ويحترم آراءهما المخالفة له.</p>
+
+                <h3>إدوم شيخ المحظرة</h3>
+                <p>أنشأ الأستاذ إدوم محظرته – محظرة الإمام نافع – في أوائل ثمانينيات القرن الماضي، وأقام فيها مدرسا متقنا للقرآن الكريم وعلومه، محتسبا في تدريسه بلا مقابل، حتى خرّج عشرات الحفاظ المجيدين لتلاوة القرآن الكريم رواية ودراية.</p>
+
+                <h3>إدوم صاحب المشاريع النافعة</h3>
+                <p>ترك الأستاذ إدوم بعده تراثا ماديا ومعنويا، مما ينفع الناس ويمكث في الأرض: مؤسسات علمية واجتماعية قائمة بذاتها، كمحظرة الإمام نافع، ومركز فطيم لتحفيط القرآن الكريم، وجمعية نافع للأعمال الخيرية، فضلا عن منافع وميزات يتمتع بها كثيرون ممن لم يكن لهم أن يصلوا إليها لولا فضل الله تعالى أولا، ثمّ جهود الأستاذ إدوم ثانيا.</p>
+
+                <h3>واجبنا تجاه الأستاذ إدوم</h3>
+                <p>حين نتحدث عن الأستاذ إدوم، أو نستعرض جانبا من خصال الخير فيه، فنحن لا نفعل ذلك تمجيدا له، أو ثناء عليه - وإن كان يستحق-؛ لأنّ الرجل قد انتقل عن دارنا، ولم يعد يتنفع بشيء من ذلك، وإنما لنحيي تلك الخصال والمعاني في نفوسنا من خلال مذاكرة سيرة من عاشوها واقعا في حياتهم.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer mt-5">
+        <div class="container">
+            <p class="mb-2 fs-5">رحم الله الشيخ إدوم أحمد جد وجعل ما قدمه في ميزان حسناته</p>
+            <p class="small opacity-75">جميع الحقوق محفوظة © 2026 - أثرٌ يبقى كصدقة جارية</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
